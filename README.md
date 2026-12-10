@@ -15,8 +15,8 @@ reporting under audit. MBA, Western Governors University.
 |---|---|---|
 | **Data analyst, BI, reporting** | [data-portfolio](https://github.com/Goodfam2025/data-portfolio) | Of these, two run end to end and include a verification script that prints PASS. |
 | **Data science, executive presentation** | [presentation-portfolio](https://github.com/Goodfam2025/presentation-portfolio) | Three slide reconstructions with change logs detailing reasons for edits or lack of edits. |
-| **Presentation design, exec comms** | [presentation-portfolio](https://github.com/Goodfam2025/presentation-portfolio) | Before/after pairs, plus one case built entirely around restraint. |
-| **Technical writing** | [analytics.fixelsmith.com](https://analytics.fixelsmith.com) | SQL, fraud detection, and public-sector analytics. |
+| **Presentation design, exec comms** | [presentation-portfolio](https://github.com/Goodfam2025/presentation-portfolio) | Before and after pairs, plus one case built entirely around what I would not change. |
+| **Technical writing** | [analytics.fixelsmith.com](https://analytics.fixelsmith.com) | SQL, fraud detection and public-sector analytics. |
 
 ## What is unusual here
 
